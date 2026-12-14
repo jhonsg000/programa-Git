@@ -1,0 +1,63 @@
+# Dependencias
+node_modules/
+.pnpm/
+.pnpm-store/
+
+# Salida de build
+dist/
+build/
+
+# Entorno
+.env
+.env.local
+.env.*.local
+
+# Private academic-site access database exports and local administration data
+.access-data/
+*.access.sql
+parque100_acceso.sql
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+server/logs/*.jsonl*
+npm-debug.log*
+
+# Varios
+.cache/
+.temp/
+
+# Empaquetados y entregas locales
+*.zip
+
+# Documento interno del desarrollador (no forma parte de la evidencia)
+bitacora-desarrollador.md
+Docs/BITACORA.md
+
+# Material interno de sustentacion del equipo (no es documentacion tecnica)
+Docs/DESCRIPCION_CARPETAS.md
+
+# Coordinacion interna de commits del equipo
+Docs/INSTRUCCIONES_COMMITS.md
+
+# Informe interno de revision tecnica (no forma parte de la entrega)
+Docs/REVISION-MEJORAS.md
+
+# Documentos internos de identidad visual, auditoria y acceso (no se publican)
+Docs/paleta-y-tipografia.md
+Docs/INFORME-AUDITORIA-SEGURIDAD.md
+Docs/ACCESO-ACADEMICO.md
+
+# Scripts y recursos exclusivos del equipo de desarrollo
+# (viven fuera del repo en ../scripts_dev; regla defensiva por si se copian aqui)
+scripts_dev/
